@@ -1,0 +1,55 @@
+.top {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    justify-content: flex-start;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.first:first-letter {
+    font-size: xxx-large;
+    font-weight: 500;
+    float: left;
+    line-height: 0.8;
+    margin-right: 8px;
+}
+
+.second {
+    text-indent: 40px;
+}
+
+footer {
+    position: fixed;
+  bottom: 0;
+  right: 2rem; /* Change to 'left: 50%' + 'translateX(-50%)' to center it */
+  z-index: 100;
+  background-color: ;
+  color: var(--bg) !important;
+  font-family: sans-serif;
+  font-size: 0.9rem;
+  font-weight: bold;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px 8px 0 0; /* Rounds only the top corners like a folder tab */
+  
+  /* Tucks it slightly down by default, then pops up on hover */
+  transform: translateY(6px);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+footer:hover {
+    transform: translateY(0); /* Pops fully into view */
+}
+
+.con {
+    margin-top: 48px;
+}
+
+:focus {
+    outline: none;
+}
