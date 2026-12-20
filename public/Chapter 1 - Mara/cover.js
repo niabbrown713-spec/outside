@@ -121,27 +121,29 @@ document.addEventListener("keydown", (event) => {
         }
 
         // Ignore if already editing so you can type the letter "e" normally
-        if (text.isContentEditable) return;
-
-        event.preventDefault(); // Prevents "e" from being typed into the box immediately
-
         if (checkPassword()) {
             text.contentEditable = "true";
             text.focus();
 
-            const innertext = prompt("What do you want your text to be?")
-            newParagraph.
-            if (innertext === null) {
-                let innertext = "Click to edit. Ctrl+E again to turn off editing mode.";   
-            }
+            // 1. Use 'let' at the top so it can be reassigned if needed
+            let innertext = prompt("What do you want your text to be?");
+    
+            // 2. Check for null (Cancel) or empty string (OK with nothing typed)
+            if (innertext === null || innertext.trim() === "") {
+                innertext = "Click to edit. Ctrl+E again to turn off editing mode.";   
+             }
+
             const newParagraph = document.createElement('p');
-            newParagraph.innerHTML = innertext;
+    
+            // 3. Use textContent instead of innerHTML for safety
+            newParagraph.textContent = innertext;
             newParagraph.classList.add('second');
 
             // Target the <div class="text"> container instead of the whole body
             const textContainer = document.querySelector('.text');
             textContainer.append(newParagraph);
         }
+
 
     }
     // Help Function
