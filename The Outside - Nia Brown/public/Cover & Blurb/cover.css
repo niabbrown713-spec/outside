@@ -1,0 +1,84 @@
+
+* {
+    font-family: Georgia, Times New Roman, Garamond;
+} 
+
+:root {
+    --bg: #314834;
+    --text: #7e9579;
+    --text-hover: #588f62;
+    --heading: #608860;
+    --text-2: #7c9e7c;
+    scrollbar-color: var(--text) var(--bg);
+}
+
+body {
+    background-color: var(--bg);
+    margin: 0 102px 0;
+}
+.wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: larger;
+    margin-bottom: 20px;
+    border-bottom: #5ec77c dotted;
+}
+
+::marker {
+    content: "";
+}
+
+ul {
+  list-style: none;
+  padding-left: 19px;
+  margin: 0;
+  gap: 11px;
+  display: flex;
+  flex-direction: column;
+  border-bottom: #5ec77c dotted;
+  padding-bottom: 23px;
+  margin-bottom: 23px;
+}
+
+li {
+  display: flex;
+  align-items: center; /* Vertically centers the circle with the text */
+  gap: 5px;            /* Adds clean space between the circle and link */
+}
+
+li::before {
+  content: "";
+  width: 10px;
+  height: 16px;
+  flex-shrink: 0;
+  background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAfElEQVR4nGNkwAGkZuj9R+Y/y7jEiE0dhiBMo4iOGIr4myuvsBqEwpGaofcfXSM6eHPlFYohTKRohrkM2XtMpGjGZggTIcWEACOptiODN1deUe6CQWDAs4xLjLBEQgqApQfqeIFUVyCnRrgLiDUEPSlTNzNhMwjZhdjUAQD+zkeQ8FZDSAAAAABJRU5ErkJggg==");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+a {
+    color: var(--text);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--text-hover);
+    text-decoration: underline;
+}
+
+h1, h2 {
+    color: var(--heading);
+}
+
+p {
+    color: var(--text-2);
+}
+
+::selection {
+    background-color: var(--text-hover);
+    color: #ffffff73;
+}
+
+
