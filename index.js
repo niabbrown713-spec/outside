@@ -47,34 +47,121 @@ const sectionMarkup = sections
   .join("");
 
 const html = `<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Explore the manuscript Outside.">
-    <title>Outside</title>
-    <style>
-      :root { color-scheme: light; font-family: Georgia, serif; color: #25231f; background: #f7f4ed; }
-      body { max-width: 760px; margin: 0 auto; padding: 4rem 1.5rem; line-height: 1.6; }
-      h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); line-height: 1; margin-bottom: .5rem; }
-      .intro { color: #625e55; margin-bottom: 3rem; }
-      section { margin: 2rem 0; }
-      h2 { font-size: 1.1rem; text-transform: uppercase; letter-spacing: .12em; color: #756b59; }
-      ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: .75rem; }
-      a { display: block; padding: .8rem 1rem; color: inherit; text-decoration: none; background: #fffdf8; border: 1px solid #e6dfd1; border-radius: .4rem; }
-      a:hover, a:focus-visible { border-color: #8d7550; outline: none; }
-      footer { margin-top: 3rem; color: #756b59; font-size: .9rem; }
-    </style>
-  </head>
-  <body>
-    <main>
-      <h1>Outside</h1>
-      <p class="intro">Browse the manuscript and related materials.</p>
-      ${sectionMarkup}
-    </main>
-    <footer>Manuscript links open in the GitHub repository.</footer>
-  </body>
-</html>
+<html lang="en"><head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23314834'/%3E%3Cpath d='M12 49V15h7v27h11v7zm26-1c-9-11-4-25 15-34 2 20-3 31-15 34Zm0 0c1-9 5-17 12-24' fill='none' stroke='%239eaa71' stroke-linecap='round' stroke-linejoin='round' stroke-width='4'/%3E%3C/svg%3E">
+        <title>The Outside - Nia Brown</title>
+        <style>
+          
+* {
+    font-family: Georgia, Times New Roman, Garamond;
+} 
+
+:root {
+    --bg: #314834;
+    --text: #7e9579;
+    --text-hover: #588f62;
+    --heading: #608860;
+    --text-2: #7c9e7c;
+    scrollbar-color: var(--text) var(--bg);
+}
+
+body {
+    background-color: var(--bg);
+    margin: 0 102px 0;
+}
+.wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: larger;
+    margin-bottom: 20px;
+    border-bottom: #5ec77c dotted;
+}
+
+::marker {
+    content: "";
+}
+
+ul {
+  list-style: none;
+  padding-left: 19px;
+  margin: 0;
+  gap: 11px;
+  display: flex;
+  flex-direction: column;
+  border-bottom: #5ec77c dotted;
+  padding-bottom: 23px;
+  margin-bottom: 23px;
+}
+
+li {
+  display: flex;
+  align-items: center; /* Vertically centers the circle with the text */
+  gap: 5px;            /* Adds clean space between the circle and link */
+}
+
+li::before {
+  content: "";
+  width: 10px;
+  height: 16px;
+  flex-shrink: 0;
+  background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAfElEQVR4nGNkwAGkZuj9R+Y/y7jEiE0dhiBMo4iOGIr4myuvsBqEwpGaofcfXSM6eHPlFYohTKRohrkM2XtMpGjGZggTIcWEACOptiODN1deUe6CQWDAs4xLjLBEQgqApQfqeIFUVyCnRrgLiDUEPSlTNzNhMwjZhdjUAQD+zkeQ8FZDSAAAAABJRU5ErkJggg==");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+a {
+    color: var(--text);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--text-hover);
+    text-decoration: underline;
+}
+
+h1, h2 {
+    color: var(--heading);
+}
+
+p {
+    color: var(--text-2);
+}
+
+::selection {
+    background-color: var(--text-hover);
+    color: #ffffff73;
+}
+
+</style>
+    </head>
+    <body id="edit" contenteditable="false">
+        <div class="wrap">
+            <h1 style="margin: 10px 0;">The Outside</h1>
+            <h2 style="margin-bottom: 30px !important;font-weight: 500;margin: 0;">By Nia Brown</h2>
+        </div>
+        <h2 style="margin-bottom: 17px !important;font-weight: 600;margin: 0;">Table Of Contents</h2>
+        <ul>
+            <li><a href="../Chapter 1 - Mara/c1.html">Chapter 1 - Mara</a></li>
+            <li><a href="../Chapter 2 - Mara/c2.html">Chapter 2 - Mara</a></li>
+            <li><a href="../Chapter 3 - John/c3.html">Chapter 3 - John</a></li>
+            <li><a href="../Chapter 4 - John/c4.html">Chapter 4 - John</a></li>
+            <li><a href="../Chapter 5 - Mara/c5.html">Chapter 5 - Mara</a></li>
+            <li><a href="../Chapter 6 - Mom/c6.html">Chapter 6 - Mom</a></li>
+            <li><a href="../Chapter 7 - John/c7.html">Chapter 7 - John</a></li>
+            <li><a href="../Chapter 8 - Mara/c8.html">Chapter 8 - Mara</a></li>
+            <li><a href="../Epilogue/ep.html">Epilogue</a></li>
+            <li><a href="../Author's Note/note.html">Author's Note</a></li>
+        </ul>
+        <h2 style="margin-bottom: 17px !important;font-weight: 600;margin: 0;">Blurb</h2>
+        <p>At a house in Maine, A mom doesn't want her kids to go outside for a unknown reason. John and Mara, the kids of the story, find out that their Mom hasn't done this protecting for them for nothing. Do John and Mara leave their house to see what's really behind the door?</p>
+        <!-- keep this this at bottom -->
+        <script src="../Chapter 1 - Mara/cover.js"></script>
+    
+</body></html>
 `;
 
 const outputDirectory = path.join(__dirname, "public");
