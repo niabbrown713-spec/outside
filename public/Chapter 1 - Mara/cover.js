@@ -73,7 +73,7 @@ function checkpasswordToPublish() {
     if (password === "0713") {
         navigator.clipboard.writeText(document.documentElement.outerHTML);
         alert("Code copied!");
-        alert("Filename is: " + filename;
+        alert("Filename is: " + filename);
     } else {
         alert("Access denied.");
         return false;
