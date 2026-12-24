@@ -38,6 +38,7 @@ const prevPages = {
     "c7.html": "../Chapter 6 - Mom/c6.html",
     "c8.html": "../Chapter 7 - John/c7.html",
     "ep.html": "../Chapter 8 - Mara/c8.html",
+    "note.html": "../Epilogue/ep.html",
 };
 
 // Helper function to play sound and navigate
