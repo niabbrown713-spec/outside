@@ -115,6 +115,8 @@ document.addEventListener("keydown", (event) => {
 
     // ---> ADD PARAGRAPH & EDIT ("e" key) <---
     if (event.key === 'e' && !event.ctrlKey && !event.metaKey) {
+        if (text && text.isContentEditable) return;
+        event.preventDefault();
         if (!text) {
             alert('No element with id="edit" found.');
             return;
